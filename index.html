@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Croí Evolve Fitness | Personal Training Dublin 8 &amp; Small Group Coaching</title>
+<meta name="description" content="Private personal training studio in Dublin 8. Semi-private coaching, small group training, Mat Pilates and Ritbox, plus online coaching. Book a trial session.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://croievolve.ie/">
+
+<link rel="icon" type="image/png" sizes="32x32" href="brand_assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="brand_assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Croí Evolve Fitness | Personal Training Dublin 8 &amp; Small Group Coaching">
+<meta property="og:description" content="Private personal training studio in Dublin 8. Semi-private coaching, small group training, Mat Pilates and Ritbox, plus online coaching. Book a trial session.">
+<meta property="og:url" content="https://croievolve.ie/">
+<meta property="og:image" content="https://croievolve.ie/brand_assets/CROI_LOGO.png">
+<meta property="og:locale" content="en_IE">
+<meta property="og:site_name" content="Croí Evolve Fitness">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Croí Evolve Fitness | Personal Training Dublin 8 &amp; Small Group Coaching">
+<meta name="twitter:description" content="Private personal training studio in Dublin 8. Semi-private coaching, small group training, Mat Pilates and Ritbox, plus online coaching. Book a trial session.">
+<meta name="twitter:image" content="https://croievolve.ie/brand_assets/CROI_LOGO.png">
+
+<!-- JSON-LD LocalBusiness -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ExerciseGym",
+  "name": "Croí Evolve Fitness",
+  "image": "https://croievolve.ie/brand_assets/CROI_LOGO.png",
+  "telephone": "+353874781582",
+  "email": "info@croievolve.ie",
+  "url": "https://croievolve.ie/",
+  "priceRange": "Enquire for pricing",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "3rd Floor, Private Studio, Iveagh Fitness Club, Bride Road",
+    "addressLocality": "Dublin",
+    "addressRegion": "Dublin 8",
+    "postalCode": "D08 KR12",
+    "addressCountry": "IE"
+  },
+  "sameAs": [
+    "https://www.instagram.com/croievolve/",
+    "https://www.tiktok.com/@croievolve"
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          evolve: '#67D63B',
+          deep: '#3FAF22',
+          silver: '#D9D9D9',
+          graphite: '#1A1A1A',
+          muted: '#888888',
+        },
+        fontFamily: {
+          heading: ['Montserrat', 'sans-serif'],
+          body: ['Roboto', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="antialiased">
+
+<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:bg-evolve focus:text-black focus:px-4 focus:py-2 focus:rounded-full focus:z-[100]">Skip to content</a>
+
+<!-- ===================== NAV ===================== -->
+<header class="fixed top-0 inset-x-0 z-50 bg-black/85 backdrop-blur-md border-b border-white/5">
+  <nav class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
+    <a href="#main" class="flex items-center gap-2 shrink-0" aria-label="Croí Evolve Fitness home">
+      <img src="brand_assets/CROI_LOGO_trimmed.png" alt="Croí Evolve Fitness logo" class="h-10 w-auto">
+    </a>
+
+    <ul class="hidden lg:flex items-center gap-9 font-heading text-sm font-medium tracking-wide text-silver">
+      <li><a href="#services" class="hover:text-evolve transition-colors">Services</a></li>
+      <li><a href="#why-us" class="hover:text-evolve transition-colors">Why Us</a></li>
+      <li><a href="#about" class="hover:text-evolve transition-colors">About</a></li>
+      <li><a href="#location" class="hover:text-evolve transition-colors">Location</a></li>
+      <li><a href="#contact" class="hover:text-evolve transition-colors">Contact</a></li>
+      <li><a href="#faq" class="hover:text-evolve transition-colors">FAQ</a></li>
+    </ul>
+
+    <div class="hidden md:flex items-center gap-3">
+      <a href="tel:+353874781582"
+         data-event="click_call" data-event-location="nav"
+         class="btn-pill-nav outline">Call Us</a>
+      <a href="https://wa.me/353874781582?text=Hi%20Cro%C3%AD%20Evolve%2C%20I%27d%20like%20to%20book%20a%20trial%20session%21"
+         target="_blank" rel="noopener noreferrer"
+         data-event="click_primary_cta" data-event-location="nav"
+         class="btn-pill-nav primary">Book a Trial</a>
+    </div>
+
+    <button id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden relative w-9 h-9 flex items-center justify-center">
+      <span class="sr-only">Toggle menu</span>
+      <svg id="hamburger-icon" width="26" height="26" viewBox="0 0 26 26" fill="none">
+        <line class="hamburger-line" x1="3" y1="7" x2="23" y2="7" stroke="white" stroke-width="2" stroke-linecap="round"/>
+        <line class="hamburger-line" x1="3" y1="13" x2="23" y2="13" stroke="white" stroke-width="2" stroke-linecap="round"/>
+        <line class="hamburger-line" x1="3" y1="19" x2="23" y2="19" stroke="white" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </nav>
+
+  <div id="mobile-menu" class="mobile-nav md:hidden absolute inset-x-0 top-20 bg-black border-b border-white/10 px-6 py-6">
+    <ul class="flex flex-col gap-5 font-heading text-base font-medium text-silver">
+      <li><a href="#services" class="nav-link block py-1 hover:text-evolve transition-colors">Services</a></li>
+      <li><a href="#why-us" class="nav-link block py-1 hover:text-evolve transition-colors">Why Us</a></li>
+      <li><a href="#about" class="nav-link block py-1 hover:text-evolve transition-colors">About</a></li>
+      <li><a href="#location" class="nav-link block py-1 hover:text-evolve transition-colors">Location</a></li>
+      <li><a href="#contact" class="nav-link block py-1 hover:text-evolve transition-colors">Contact</a></li>
+      <li><a href="#faq" class="nav-link block py-1 hover:text-evolve transition-colors">FAQ</a></li>
+      <li class="pt-2 flex flex-col gap-3">
+        <a href="tel:+353874781582"
+           data-event="click_call" data-event-location="mobile_nav"
+           class="btn-secondary w-full justify-center">Call Us</a>
+        <a href="https://wa.me/353874781582?text=Hi%20Cro%C3%AD%20Evolve%2C%20I%27d%20like%20to%20book%20a%20trial%20session%21"
+           target="_blank" rel="noopener noreferrer"
+           data-event="click_primary_cta" data-event-location="mobile_nav"
+           class="btn-primary w-full justify-center">Book a Trial Session</a>
+      </li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="relative pt-36 pb-0 sm:pt-44 overflow-hidden hero-bg">
+    <img src="Photos/STUDIO_HERO_2.png" alt="Croí Evolve Fitness private studio, Dublin 8" class="absolute inset-0 w-full h-full object-cover" aria-hidden="true">
+    <div class="absolute inset-0 hero-vignette" aria-hidden="true"></div>
+
+    <div class="relative max-w-6xl mx-auto px-5 sm:px-8 text-center pb-20 sm:pb-28">
+      <p class="eyebrow justify-center mb-7" data-reveal>Private Studio</p>
+      <h1 class="hero-headline mb-7" data-reveal>
+        Train Smarter.<br>
+        <span class="bg-gradient-to-r from-evolve to-deep bg-clip-text text-transparent">Evolve Further.</span>
+      </h1>
+      <p class="max-w-2xl mx-auto text-lg sm:text-xl text-silver/90 mb-10 leading-[1.7]" data-reveal>
+        For anyone who's started and stopped one too many times. Personal training and small group coaching in a private studio, with a coach who keeps you on track when motivation runs out.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4" data-reveal>
+        <a href="https://wa.me/353874781582?text=Hi%20Cro%C3%AD%20Evolve%2C%20I%27d%20like%20to%20book%20a%20trial%20session%21"
+           target="_blank" rel="noopener noreferrer"
+           data-event="click_primary_cta" data-event-location="hero"
+           class="btn-primary">
+          Book a Trial Session
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#services" data-event="click_secondary_cta" data-event-location="hero" class="btn-secondary">
+          Explore Coaching Options
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TRUST BAR ===================== -->
+  <section class="relative bg-graphite border-y border-white/5 py-10 sm:py-12 glow-radial overflow-hidden">
+    <div class="relative max-w-4xl mx-auto px-5 sm:px-8 text-center">
+      <div class="flex items-center justify-center gap-2 mb-5" data-reveal>
+        <span class="text-evolve text-lg tracking-widest" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <span class="font-heading font-bold text-sm sm:text-base uppercase tracking-[0.08em]">Rated by Our Fitness Family</span>
+      </div>
+      <p class="font-heading font-extrabold text-xl sm:text-3xl tracking-[-0.01em] leading-snug mb-5" data-reveal>
+        A private fitness studio built for people who want to feel supported.
+      </p>
+      <p class="text-silver/60 text-sm uppercase tracking-[0.1em]" data-reveal>Join members building strength, confidence, and consistency with real coaching</p>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES (MOSAIC) ===================== -->
+  <section id="services" class="py-24 sm:py-32 bg-black">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="max-w-2xl mb-16" data-reveal>
+        <p class="chip inline-block mb-5">What We Offer</p>
+        <h2 class="font-heading font-extrabold text-3xl sm:text-5xl tracking-[-0.02em] mb-5">Six ways to train. One standard of coaching.</h2>
+        <p class="text-silver/80 text-lg">Pick the format that fits how you want to train. Every one is coached properly, with clear pricing and no surprises.</p>
+      </div>
+
+      <div class="space-y-8">
+
+        <!-- Service 1: Semi-Private PT -->
+        <article class="grid lg:grid-cols-2 card-surface shadow-card overflow-hidden" data-reveal>
+          <div class="relative aspect-[4/3] lg:aspect-auto lg:min-h-[420px]">
+            <img src="Photos/SEMI_PRIVATE_PT.png" alt="Semi-private personal training session at Cro&iacute; Evolve Fitness, Dublin 8" class="absolute inset-0 w-full h-full object-cover">
+          </div>
+          <div class="p-8 sm:p-10 lg:p-12 flex flex-col justify-center">
+            <p class="chip inline-block mb-4 w-fit">Semi-Private PT</p>
+            <h3 class="font-heading font-extrabold text-2xl sm:text-3xl tracking-[-0.01em] mb-2">The Most Personal Way to Train</h3>
+            <p class="text-evolve text-sm font-heading font-semibold uppercase tracking-[0.06em] mb-4">Premium coaching. Your programme. Progress you can measure.</p>
+            <p class="text-silver/80 mb-6 leading-[1.7]">A 2:1 coached programme built around your goals. Book a slot and no one else fills it, your session turns into 1:1 coaching at no extra cost.</p>
+            <ul class="space-y-2 text-sm text-silver/75 mb-7">
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>A programme built for you: fat loss, strength, sports performance or injury recovery</li>
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>Automatic upgrade to 1:1 coaching whenever your slot is free</li>
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>Full physical assessment every 3 months</li>
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>No contract, cancel anytime with 7 days&rsquo; notice</li>
+            </ul>
+            <div class="grid sm:grid-cols-2 gap-4 mb-7">
+              <div class="rounded-xl border border-white/10 overflow-hidden">
+                <p class="text-xs uppercase tracking-[0.1em] text-silver/50 px-4 pt-3 pb-2">Monthly</p>
+                <div class="divide-y divide-white/10">
+                  <div class="flex items-center justify-between px-4 py-2.5"><span class="text-silver/70 text-sm">2&times; / week</span><span class="font-heading font-bold text-sm">&euro;320<span class="text-silver/50 font-normal">/mo</span></span></div>
+                  <div class="flex items-center justify-between px-4 py-2.5"><span class="text-silver/70 text-sm">3&times; / week</span><span class="font-heading font-bold text-sm">&euro;420<span class="text-silver/50 font-normal">/mo</span></span></div>
+                  <div class="flex items-center justify-between px-4 py-2.5"><span class="text-silver/70 text-sm">4&times; / week</span><span class="font-heading font-bold text-sm">&euro;540<span class="text-silver/50 font-normal">/mo</span></span></div>
+                  <div class="flex items-center justify-between px-4 py-2.5"><span class="text-silver/70 text-sm">5&times; / week</span><span class="font-heading font-bold text-sm">&euro;600<span class="text-silver/50 font-normal">/mo</span></span></div>
+                </div>
+              </div>
+              <div class="rounded-xl border border-evolve/25 overflow-hidden">
+                <p class="text-xs uppercase tracking-[0.1em] text-evolve/80 px-4 pt-3 pb-2">Quarterly &middot; save up to 10%</p>
+                <div class="divide-y divide-white/10">
+                  <div class="flex items-center justify-between px-4 py-2.5"><span class="text-silver/70 text-sm">2&times; / week</span><span class="font-heading font-bold text-sm">&euro;890<span class="text-silver/50 font-normal">/12wks</span></span></div>
+                  <div class="flex items-center justify-between px-4 py-2.5"><span class="text-silver/70 text-sm">3&times; / week</span><span class="font-heading font-bold text-sm">&euro;1,155<span class="text-silver/50 font-normal">/12wks</span></span></div>
+                  <div class="flex items-center justify-between px-4 py-2.5"><span class="text-silver/70 text-sm">4&times; / week</span><span class="font-heading font-bold text-sm">&euro;1,440<span class="text-silver/50 font-normal">/12wks</span></span></div>
+                  <div class="flex items-center justify-between px-4 py-2.5"><span class="text-silver/70 text-sm">5&times; / week</span><span class="font-heading font-bold text-sm">&euro;1,650<span class="text-silver/50 font-normal">/12wks</span></span></div>
+                </div>
+              </div>
+            </div>
+            <a href="https://wa.me/353874781582?text=Hi%20Cro%C3%AD%20Evolve%2C%20I%27m%20interested%20in%20Semi-Private%20Personal%20Training!"
+               target="_blank" rel="noopener noreferrer"
+               data-event="click_booking" data-event-location="services_semi_private"
+               class="btn-primary w-fit">Book a Trial Session</a>
+          </div>
+        </article>
+
+        <!-- Service 2: Small Group Training -->
+        <article class="grid lg:grid-cols-2 card-surface shadow-card overflow-hidden" data-reveal>
+          <div class="relative aspect-[4/3] lg:aspect-auto lg:min-h-[420px] lg:order-2">
+            <img src="Photos/SMALL_GROUP_TRAINING.png" alt="Small group training session at Cro&iacute; Evolve Fitness, Dublin 8" class="absolute inset-0 w-full h-full object-cover">
+          </div>
+          <div class="p-8 sm:p-10 lg:p-12 flex flex-col justify-center lg:order-1">
+            <p class="chip inline-block mb-4 w-fit">Small Group Training</p>
+            <h3 class="font-heading font-extrabold text-2xl sm:text-3xl tracking-[-0.01em] mb-2">Small Enough to Notice You</h3>
+            <p class="text-evolve text-sm font-heading font-semibold uppercase tracking-[0.06em] mb-4">Train Together, Progress Individually</p>
+            <p class="text-silver/80 mb-6 leading-[1.7]">A coached strength and conditioning programme for groups of up to 6, built around your goals and led by your coach every session in our private studio.</p>
+            <ul class="space-y-2 text-sm text-silver/75 mb-7">
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>Six people per session, never more</li>
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>Fixed weekly timetable with 4-week progressive training blocks</li>
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>WhatsApp access to your coach plus a monthly progress check-in</li>
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>No contract, cancel anytime with 7 days&rsquo; notice</li>
+            </ul>
+            <div class="rounded-xl border border-white/10 divide-y divide-white/10 overflow-hidden mb-4">
+              <div class="flex items-center justify-between px-4 py-2.5"><span class="text-silver/70 text-sm">Essential &middot; 2&times; / week</span><span class="font-heading font-bold text-sm">&euro;149<span class="text-silver/50 font-normal">/mo</span></span></div>
+              <div class="flex items-center justify-between px-4 py-2.5"><span class="text-silver/70 text-sm">Transform &middot; 3&times; / week</span><span class="font-heading font-bold text-sm">&euro;189<span class="text-silver/50 font-normal">/mo</span></span></div>
+              <div class="flex items-center justify-between px-4 py-2.5"><span class="text-silver/70 text-sm">Trial session <span class="text-silver/50">(credited if you join within 7 days)</span></span><span class="font-heading font-bold text-sm">&euro;20</span></div>
+            </div>
+            <p class="text-xs text-evolve/90 mb-7">Founding Member Rate for the first 10 members: 2&times;/week &euro;119/mo &middot; 3&times;/week &euro;159/mo, locked in for 3 months.</p>
+            <a href="https://wa.me/353874781582?text=Hi%20Cro%C3%AD%20Evolve%2C%20I%27m%20interested%20in%20Small%20Group%20Training!"
+               target="_blank" rel="noopener noreferrer"
+               data-event="click_booking" data-event-location="services_small_group"
+               class="btn-primary w-fit">Book a Trial Session</a>
+          </div>
+        </article>
+
+        <!-- Service 3: Mat Pilates -->
+        <article class="grid lg:grid-cols-2 card-surface shadow-card overflow-hidden" data-reveal>
+          <div class="relative aspect-[4/3] lg:aspect-auto lg:min-h-[420px]">
+            <img src="Photos/PILATES.png" alt="Instructor-led Mat Pilates class at Cro&iacute; Evolve Fitness, Dublin 8" class="absolute inset-0 w-full h-full object-cover">
+          </div>
+          <div class="p-8 sm:p-10 lg:p-12 flex flex-col justify-center">
+            <p class="chip inline-block mb-4 w-fit">Mat Pilates</p>
+            <h3 class="font-heading font-extrabold text-2xl sm:text-3xl tracking-[-0.01em] mb-2">Move Better. Feel Stronger.</h3>
+            <p class="text-evolve text-sm font-heading font-semibold uppercase tracking-[0.06em] mb-4">Instructor-led Mat Pilates in Dublin 8, scaled to wherever you're starting from.</p>
+            <p class="text-silver/80 mb-6 leading-[1.7]">A qualified instructor leads classes of up to 10 people, working on core strength, posture, mobility and flexibility, with modifications for every level in the room.</p>
+            <ul class="space-y-2 text-sm text-silver/75 mb-7">
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>Qualified instructor, maximum 10 per class</li>
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>Core strength, mobility, posture and flexibility</li>
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>Low-impact, suitable alongside injury recovery</li>
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>Modifications provided throughout for every level</li>
+            </ul>
+            <div class="rounded-xl border border-white/10 divide-y divide-white/10 overflow-hidden mb-7">
+              <div class="flex items-center justify-between px-4 py-2.5"><span class="text-silver/70 text-sm">Free trial <span class="text-silver/50">(first-time only)</span></span><span class="font-heading font-bold text-sm text-evolve">On us</span></div>
+              <div class="flex items-center justify-between px-4 py-2.5"><span class="text-silver/70 text-sm">Single session</span><span class="font-heading font-bold text-sm">&euro;15</span></div>
+              <div class="flex items-center justify-between px-4 py-2.5"><span class="text-silver/70 text-sm">Monthly package <span class="text-silver/50">(4 sessions, valid 6 weeks)</span></span><span class="font-heading font-bold text-sm">&euro;49</span></div>
+            </div>
+            <a href="https://wa.me/353874781582?text=Hi%20Cro%C3%AD%20Evolve%2C%20I%27d%20like%20to%20book%20my%20free%20Mat%20Pilates%20trial!"
+               target="_blank" rel="noopener noreferrer"
+               data-event="click_booking" data-event-location="services_pilates"
+               class="btn-primary w-fit">Book Your Free Trial</a>
+          </div>
+        </article>
+
+        <!-- Service 4: Ritbox -->
+        <article class="grid lg:grid-cols-2 card-surface shadow-card overflow-hidden" data-reveal>
+          <div class="relative aspect-[4/3] lg:aspect-auto lg:min-h-[420px] lg:order-2">
+            <img src="Photos/RITBOX.png" alt="High-intensity Ritbox class in session at Cro&iacute; Evolve Fitness, Dublin 8" class="absolute inset-0 w-full h-full object-cover">
+          </div>
+          <div class="p-8 sm:p-10 lg:p-12 flex flex-col justify-center lg:order-1">
+            <p class="chip inline-block mb-4 w-fit">Ritbox</p>
+            <h3 class="font-heading font-extrabold text-2xl sm:text-3xl tracking-[-0.01em] mb-2">It&rsquo;s Not Dance. It&rsquo;s a Workout.</h3>
+            <p class="text-evolve text-sm font-heading font-semibold uppercase tracking-[0.06em] mb-4">High-intensity. Brazilian-born. Built to burn.</p>
+            <p class="text-silver/80 mb-6 leading-[1.7]">Ritbox combines functional movements, martial arts strikes and HIIT, all synced to upbeat music. The rhythm makes it feel like a dance class. The work it does to your legs and lungs tells you it's a workout.</p>
+            <ul class="space-y-2 text-sm text-silver/75 mb-7">
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>Functional movements, martial arts strikes and HIIT, synced to music</li>
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>Licensed format, delivered by a certified instructor</li>
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>Maximum 10 people per class, full energy, never crowded</li>
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>1 free trial before you commit</li>
+            </ul>
+            <div class="rounded-xl border border-white/10 divide-y divide-white/10 overflow-hidden mb-7">
+              <div class="flex items-center justify-between px-4 py-2.5"><span class="text-silver/70 text-sm">Free trial <span class="text-silver/50">(first-time only)</span></span><span class="font-heading font-bold text-sm text-evolve">On us</span></div>
+              <div class="flex items-center justify-between px-4 py-2.5"><span class="text-silver/70 text-sm">Single session</span><span class="font-heading font-bold text-sm">&euro;17</span></div>
+              <div class="flex items-center justify-between px-4 py-2.5"><span class="text-silver/70 text-sm">4-session pack <span class="text-silver/50">(&euro;14.25/class, valid 6 weeks)</span></span><span class="font-heading font-bold text-sm">&euro;57</span></div>
+              <div class="flex items-center justify-between px-4 py-2.5"><span class="text-silver/70 text-sm">8-session pack <span class="text-silver/50">(&euro;12.12/class, valid 6 weeks)</span></span><span class="font-heading font-bold text-sm">&euro;97</span></div>
+            </div>
+            <a href="https://wa.me/353874781582?text=Hi%20Cro%C3%AD%20Evolve%2C%20I%27d%20like%20to%20book%20my%20free%20Ritbox%20trial!"
+               target="_blank" rel="noopener noreferrer"
+               data-event="click_booking" data-event-location="services_ritbox"
+               class="btn-primary w-fit">Book Your Free Trial</a>
+          </div>
+        </article>
+
+        <!-- Service 5: Online Coaching -->
+        <article class="grid lg:grid-cols-2 card-surface shadow-card overflow-hidden" data-reveal>
+          <div class="relative aspect-[4/3] lg:aspect-auto lg:min-h-[420px]">
+            <img src="Photos/ONLINE_COACHING.png" alt="Online coaching app and remote training plan from Cro&iacute; Evolve Fitness" class="absolute inset-0 w-full h-full object-cover">
+          </div>
+          <div class="p-8 sm:p-10 lg:p-12 flex flex-col justify-center">
+            <p class="chip inline-block mb-4 w-fit">Online Coaching</p>
+            <h3 class="font-heading font-extrabold text-2xl sm:text-3xl tracking-[-0.01em] mb-2">Your Coach. Your Programme. Anywhere.</h3>
+            <p class="text-evolve text-sm font-heading font-semibold uppercase tracking-[0.06em] mb-4">Custom training. Weekly check-ins. No contract.</p>
+            <p class="text-silver/80 mb-6 leading-[1.7]">A training programme built around your goals and delivered through your coaching app, updated every 4 weeks, with your coach checking in on you every single week.</p>
+            <ul class="space-y-2 text-sm text-silver/75 mb-7">
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>Custom programme built around your goals, schedule and equipment</li>
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>Progressed every 4 weeks, so no two months look the same</li>
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>Weekly WhatsApp check-in, coach responds every Tuesday</li>
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>Coaching app access (My PT Hub) for logging, tracking and a video library</li>
+            </ul>
+            <div class="grid grid-cols-3 gap-3 mb-7">
+              <div class="rounded-xl border border-white/10 px-3 py-4 text-center">
+                <p class="font-heading font-extrabold text-xl text-evolve">&euro;149</p>
+                <p class="text-[11px] uppercase tracking-[0.08em] text-silver/60 mt-1">Per Month</p>
+              </div>
+              <div class="rounded-xl border border-white/10 px-3 py-4 text-center">
+                <p class="font-heading font-extrabold text-xl">No</p>
+                <p class="text-[11px] uppercase tracking-[0.08em] text-silver/60 mt-1">Contract</p>
+              </div>
+              <div class="rounded-xl border border-white/10 px-3 py-4 text-center">
+                <p class="font-heading font-extrabold text-xl">Free</p>
+                <p class="text-[11px] uppercase tracking-[0.08em] text-silver/60 mt-1">Discovery Call</p>
+              </div>
+            </div>
+            <a href="https://wa.me/353874781582?text=Hi%20Cro%C3%AD%20Evolve%2C%20I%27d%20like%20to%20book%20a%20free%20discovery%20call%20for%20Online%20Coaching!"
+               target="_blank" rel="noopener noreferrer"
+               data-event="click_booking" data-event-location="services_online"
+               class="btn-primary w-fit">Book a Free Discovery Call</a>
+          </div>
+        </article>
+
+        <!-- Service 6: Studio Rental -->
+        <article class="grid lg:grid-cols-2 card-surface shadow-card overflow-hidden" data-reveal>
+          <div class="relative aspect-[4/3] lg:aspect-auto lg:min-h-[420px] lg:order-2">
+            <img src="Photos/STUDIO_HERO_2.png" alt="Private studio space available for rental at Cro&iacute; Evolve Fitness, Dublin 8" class="absolute inset-0 w-full h-full object-cover">
+          </div>
+          <div class="p-8 sm:p-10 lg:p-12 flex flex-col justify-center lg:order-1">
+            <p class="chip inline-block mb-4 w-fit">Studio Rental</p>
+            <h3 class="font-heading font-extrabold text-2xl sm:text-3xl tracking-[-0.01em] mb-2">Your Studio. Your Shoot.</h3>
+            <p class="text-evolve text-sm font-heading font-semibold uppercase tracking-[0.06em] mb-4">A fully-equipped private studio, by exclusive booking only.</p>
+            <p class="text-silver/80 mb-6 leading-[1.7]">Exclusive private access to the Cro&iacute; Evolve studio, fully equipped and professionally designed, available to fitness professionals, content creators, photographers and corporates.</p>
+            <ul class="space-y-2 text-sm text-silver/75 mb-7">
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>Exclusive private access during dedicated rental slots</li>
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>Full studio equipment access included</li>
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>Ideal for content creation, photo/video shoots and workshops</li>
+              <li class="flex gap-2"><span class="text-evolve" aria-hidden="true">&#10003;</span>Flexible booking, enquire to check availability</li>
+            </ul>
+            <p class="text-silver/70 text-sm mb-7 italic">Pricing available on enquiry. Contact us to discuss your needs and check availability.</p>
+            <a href="https://wa.me/353874781582?text=Hi%20Cro%C3%AD%20Evolve%2C%20I%27d%20like%20to%20enquire%20about%20Studio%20Rental!"
+               target="_blank" rel="noopener noreferrer"
+               data-event="click_booking" data-event-location="services_rental"
+               class="btn-primary w-fit">Enquire About Rental</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <svg class="pulse-divider" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,14 L500,14 L520,4 L540,24 L560,14 L1200,14" fill="none" stroke="#3FAF22" stroke-width="1.5"/>
+  </svg>
+
+  <!-- ===================== WHY CHOOSE US ===================== -->
+  <section id="why-us" class="py-24 sm:py-32 bg-graphite">
+    <div class="max-w-5xl mx-auto px-5 sm:px-8 text-center mb-20" data-reveal>
+      <p class="chip inline-block mb-7">Why Croí Evolve</p>
+      <p class="manifesto-text">
+        We don't run a class schedule. <span class="accent">We build coaching around you</span>: your goals, your body, your life. We're thinking about the next ten years, not the next ten days.
+      </p>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10">
+        <div class="flex gap-4" data-reveal>
+          <svg class="shrink-0 mt-1" width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 13l4 4L21 6" stroke="#67D63B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div>
+            <h3 class="font-heading font-bold text-lg mb-1.5">Coaches Invested in Your Progress</h3>
+            <p class="text-silver/75 text-[15px]">Every session is led by a qualified coach who tracks what you're doing, not just whether you showed up.</p>
+          </div>
+        </div>
+        <div class="flex gap-4" data-reveal>
+          <svg class="shrink-0 mt-1" width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 13l4 4L21 6" stroke="#67D63B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div>
+            <h3 class="font-heading font-bold text-lg mb-1.5">No Two Programmes Alike</h3>
+            <p class="text-silver/75 text-[15px]">No generic plans. Every programme adapts to how you move, what you're working towards, and the time you actually have.</p>
+          </div>
+        </div>
+        <div class="flex gap-4" data-reveal>
+          <svg class="shrink-0 mt-1" width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 13l4 4L21 6" stroke="#67D63B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div>
+            <h3 class="font-heading font-bold text-lg mb-1.5">A Private Studio</h3>
+            <p class="text-silver/75 text-[15px]">Train away from the crowded gym floor, in a space built for focus.</p>
+          </div>
+        </div>
+        <div class="flex gap-4" data-reveal>
+          <svg class="shrink-0 mt-1" width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 13l4 4L21 6" stroke="#67D63B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div>
+            <h3 class="font-heading font-bold text-lg mb-1.5">Community &amp; Accountability</h3>
+            <p class="text-silver/75 text-[15px]">A culture that shows up for you, and that you show up for.</p>
+          </div>
+        </div>
+        <div class="flex gap-4" data-reveal>
+          <svg class="shrink-0 mt-1" width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 13l4 4L21 6" stroke="#67D63B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div>
+            <h3 class="font-heading font-bold text-lg mb-1.5">Built for the Next Ten Years</h3>
+            <p class="text-silver/75 text-[15px]">Progress that compounds, not a six-week sprint you'll have to start again in January.</p>
+          </div>
+        </div>
+        <div class="flex gap-4" data-reveal>
+          <svg class="shrink-0 mt-1" width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 13l4 4L21 6" stroke="#67D63B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div>
+            <h3 class="font-heading font-bold text-lg mb-1.5">6 Different Ways to Train</h3>
+            <p class="text-silver/75 text-[15px]">Semi-private, small group, Pilates, Ritbox, online or studio hire. Train the way that fits your life.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="py-24 sm:py-32 bg-black glow-radial">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-14 items-center">
+      <div data-reveal>
+        <p class="chip inline-block mb-6">About Croí Evolve</p>
+        <h2 class="font-heading font-extrabold text-3xl sm:text-5xl tracking-[-0.02em] mb-7">&ldquo;Cro&iacute;&rdquo; is the Irish word for heart.</h2>
+        <p class="text-lg text-silver/85 mb-8">
+          Cro&iacute; Evolve Fitness is a private personal training and small group coaching studio in Dublin 8. We keep numbers small on purpose, so coaching stays personal and members actually get seen. Heart is in the name for a reason. It shapes how we coach, how we show up for our members, and how we judge whether it's working.
+        </p>
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="chip">Progress</span>
+          <span class="chip">Community</span>
+          <span class="chip">Consistency</span>
+          <span class="chip">Accountability</span>
+          <span class="chip">Wellbeing</span>
+        </div>
+      </div>
+
+      <div class="relative aspect-[4/5] rounded-2xl overflow-hidden card-surface shadow-glow" data-reveal>
+        <img src="Photos/COACH_ALLEN.png" alt="Coach Allen coaching a client at Cro&iacute; Evolve Fitness, Dublin 8" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0" style="background: linear-gradient(180deg, transparent 50%, rgba(0,0,0,0.85) 100%);"></div>
+        <dl class="absolute inset-x-0 bottom-0 p-7 flex items-center justify-between">
+          <div>
+            <dt class="sr-only">Services offered</dt>
+            <dd class="font-heading font-extrabold text-3xl text-evolve">6+</dd>
+            <dd class="text-xs uppercase tracking-[0.12em] text-silver/70 mt-1">Services</dd>
+          </div>
+          <div>
+            <dt class="sr-only">Training ratio</dt>
+            <dd class="font-heading font-extrabold text-3xl text-evolve">2:1</dd>
+            <dd class="text-xs uppercase tracking-[0.12em] text-silver/70 mt-1">Ratio</dd>
+          </div>
+          <div>
+            <dt class="sr-only">Location</dt>
+            <dd class="font-heading font-extrabold text-3xl text-evolve">D08</dd>
+            <dd class="text-xs uppercase tracking-[0.12em] text-silver/70 mt-1">Dublin</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section id="testimonials" class="py-24 sm:py-32 bg-graphite">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="max-w-2xl mb-6" data-reveal>
+        <p class="chip inline-block mb-5">Member Stories</p>
+        <h2 class="font-heading font-extrabold text-3xl sm:text-5xl tracking-[-0.02em] mb-4">What our members say.</h2>
+        <p class="text-silver/70 text-sm">Real reviews from real members, straight from Google.</p>
+      </div>
+
+      <div class="mt-10" data-reveal>
+        <script src="https://elfsightcdn.com/platform.js" async></script>
+        <div class="elfsight-app-5ffba53c-bbce-4408-b51c-1cb0b0121709" data-elfsight-app-lazy></div>
+      </div>
+
+      <div class="text-center mt-12" data-reveal>
+        <a href="https://maps.app.goo.gl/NfHRKNemuNTQok5r9" target="_blank" rel="noopener noreferrer"
+           data-event="click_google_reviews" data-event-location="testimonials"
+           class="btn-secondary">See Reviews on Google</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LOCATION ===================== -->
+  <section id="location" class="py-24 sm:py-32 bg-black">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-12 items-center">
+      <div data-reveal>
+        <p class="chip inline-block mb-5">Find Us</p>
+        <h2 class="font-heading font-extrabold text-3xl sm:text-5xl tracking-[-0.02em] mb-6">A private fitness studio in Dublin 8.</h2>
+        <p class="text-silver/80 mb-8 text-lg">3rd Floor, Private Studio<br>Iveagh Fitness Club, Bride Road<br>Dublin 8, D08 KR12</p>
+        <div class="flex flex-wrap gap-4">
+          <a href="https://maps.app.goo.gl/NfHRKNemuNTQok5r9" target="_blank" rel="noopener noreferrer"
+             data-event="click_location" data-event-location="location_section"
+             class="btn-primary">
+            Get Directions
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 21s7-7.4 7-12a7 7 0 1 0-14 0c0 4.6 7 12 7 12z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9" r="2.4" stroke="currentColor" stroke-width="2"/></svg>
+          </a>
+          <a href="https://wa.me/353874781582?text=Hi%20Cro%C3%AD%20Evolve%2C%20I%27d%20like%20to%20book%20a%20trial%20session%21" target="_blank" rel="noopener noreferrer"
+             data-event="click_primary_cta" data-event-location="location_section"
+             class="btn-secondary">Book a Trial Session</a>
+        </div>
+      </div>
+      <div class="card-surface shadow-glow overflow-hidden rounded-2xl h-80 lg:h-96" data-reveal>
+        <iframe
+          src="https://www.google.com/maps?q=Cro%C3%AD+Evolve+-+Fitness&ll=53.3415764,-6.2709003&z=17&output=embed"
+          width="100%" height="100%" style="border:0; filter: invert(90%) hue-rotate(180deg) contrast(0.9);"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="Map showing Croí Evolve Fitness location, Bride Road, Dublin 8"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT FORM ===================== -->
+  <section id="contact" class="py-24 sm:py-32 bg-graphite">
+    <div class="max-w-xl mx-auto px-5 sm:px-8 text-center mb-12" data-reveal>
+      <p class="chip inline-block mb-5">Get In Touch</p>
+      <h2 class="font-heading font-extrabold text-3xl sm:text-5xl tracking-[-0.02em] mb-5">Prefer to send a message?</h2>
+      <p class="text-silver/80 text-lg">Fill in the form below and we&rsquo;ll get back to you within the day, or reach us directly via WhatsApp, call or email.</p>
+    </div>
+
+    <div class="max-w-xl mx-auto px-5 sm:px-8" data-reveal>
+      <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" class="card-surface shadow-card p-8 sm:p-10 space-y-5">
+        <input type="hidden" name="access_key" value="3f1236cf-8aef-4f74-855b-28e8f8350286">
+        <input type="hidden" name="subject" value="New enquiry from croievolve.ie">
+        <input type="hidden" name="from_name" value="Croí Evolve Website">
+        <input type="hidden" id="contact-redirect" name="redirect" value="">
+        <input type="checkbox" name="botcheck" class="hidden">
+
+        <div>
+          <label for="contact-name" class="block text-sm text-silver/70 mb-2">Name</label>
+          <input id="contact-name" name="name" type="text" required
+                 class="w-full bg-black/40 border border-white/10 rounded-lg px-4 py-3 text-sm text-white placeholder-silver/40 focus:outline-none focus:border-evolve transition-colors"
+                 placeholder="Your full name">
+        </div>
+        <div>
+          <label for="contact-email" class="block text-sm text-silver/70 mb-2">Email</label>
+          <input id="contact-email" name="email" type="email" required
+                 class="w-full bg-black/40 border border-white/10 rounded-lg px-4 py-3 text-sm text-white placeholder-silver/40 focus:outline-none focus:border-evolve transition-colors"
+                 placeholder="you@example.com">
+        </div>
+        <div>
+          <label for="contact-phone" class="block text-sm text-silver/70 mb-2">Phone <span class="text-silver/40">(optional)</span></label>
+          <input id="contact-phone" name="phone" type="tel"
+                 class="w-full bg-black/40 border border-white/10 rounded-lg px-4 py-3 text-sm text-white placeholder-silver/40 focus:outline-none focus:border-evolve transition-colors"
+                 placeholder="+353 ...">
+        </div>
+        <div>
+          <label for="contact-message" class="block text-sm text-silver/70 mb-2">Message</label>
+          <textarea id="contact-message" name="message" rows="4" required
+                    class="w-full bg-black/40 border border-white/10 rounded-lg px-4 py-3 text-sm text-white placeholder-silver/40 focus:outline-none focus:border-evolve transition-colors resize-none"
+                    placeholder="Tell us about your goals..."></textarea>
+        </div>
+
+        <button type="submit" id="contact-submit"
+                class="btn-primary w-full justify-center">Send Message</button>
+
+        <p id="contact-status" class="text-sm text-center hidden" role="status" aria-live="polite"></p>
+
+        <p class="text-xs text-silver/45 text-center">
+          By submitting, you agree to our <a href="privacy-policy.html" class="underline hover:text-evolve">Privacy Policy</a>.
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section id="faq" class="py-24 sm:py-32 bg-graphite">
+    <div class="max-w-[780px] mx-auto px-5 sm:px-8">
+      <div class="text-center mb-14" data-reveal>
+        <p class="chip inline-block mb-5">FAQ</p>
+        <h2 class="font-heading font-extrabold text-3xl sm:text-5xl tracking-[-0.02em]">Questions, answered.</h2>
+      </div>
+
+      <div class="space-y-3" data-reveal>
+
+        <details class="card-surface shadow-card px-6 py-2 group">
+          <summary class="flex items-center justify-between py-4 font-heading font-semibold text-base sm:text-lg">
+            Who is this for?
+            <svg class="faq-icon shrink-0 ml-4" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="#67D63B" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </summary>
+          <div class="faq-content"><p class="text-silver/75 pb-5 pr-8">Anyone who wants to improve their fitness, health or performance, from complete beginners to experienced athletes. Tell us your goal, weight loss, strength, sports performance, injury recovery, flexibility, general wellbeing, and we'll build a programme around it.</p></div>
+        </details>
+
+        <details class="card-surface shadow-card px-6 py-2 group">
+          <summary class="flex items-center justify-between py-4 font-heading font-semibold text-base sm:text-lg">
+            How do I get started?
+            <svg class="faq-icon shrink-0 ml-4" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="#67D63B" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </summary>
+          <div class="faq-content"><p class="text-silver/75 pb-5 pr-8">Message us on WhatsApp at +353 87 478 1582 or email info@croievolve.ie. We'll have a quick chat about your goals and find the right programme for you, then book you in for a trial session or discovery call.</p></div>
+        </details>
+
+        <details class="card-surface shadow-card px-6 py-2 group">
+          <summary class="flex items-center justify-between py-4 font-heading font-semibold text-base sm:text-lg">
+            Where are you based?
+            <svg class="faq-icon shrink-0 ml-4" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="#67D63B" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </summary>
+          <div class="faq-content"><p class="text-silver/75 pb-5 pr-8">We're on the 3rd floor of Iveagh Fitness Club, Bride Road, Dublin 8, D08 KR12. It's a private studio space, not a public gym floor.</p></div>
+        </details>
+
+        <details class="card-surface shadow-card px-6 py-2 group">
+          <summary class="flex items-center justify-between py-4 font-heading font-semibold text-base sm:text-lg">
+            I'm a complete beginner, is this suitable?
+            <svg class="faq-icon shrink-0 ml-4" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="#67D63B" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </summary>
+          <div class="faq-content"><p class="text-silver/75 pb-5 pr-8">Absolutely. All programmes are designed to meet you where you are. Every new member receives a full assessment so we can build a programme that's right for your starting point.</p></div>
+        </details>
+
+        <details class="card-surface shadow-card px-6 py-2 group">
+          <summary class="flex items-center justify-between py-4 font-heading font-semibold text-base sm:text-lg">
+            I've tried personal training before and it didn't stick. How is this different?
+            <svg class="faq-icon shrink-0 ml-4" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="#67D63B" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </summary>
+          <div class="faq-content"><p class="text-silver/75 pb-5 pr-8">Most programmes rely on you staying motivated. Ours doesn't. You get a coach who tracks your progress every session, a full assessment every 3 months to prove what's working, and accountability built into the structure rather than left up to willpower. That's the difference between starting again and actually finishing.</p></div>
+        </details>
+
+        <details class="card-surface shadow-card px-6 py-2 group">
+          <summary class="flex items-center justify-between py-4 font-heading font-semibold text-base sm:text-lg">
+            How much does it cost?
+            <svg class="faq-icon shrink-0 ml-4" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="#67D63B" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </summary>
+          <div class="faq-content"><p class="text-silver/75 pb-5 pr-8">It depends on the service. Mat Pilates starts from &euro;15/session (free trial available). Ritbox starts from &euro;17/session (free trial available). Small Group Training starts from &euro;149/month. Semi-Private PT starts from &euro;320/month. Online Coaching is &euro;149/month, no contract. Studio Rental is priced on enquiry. Get in touch and we'll walk you through the options.</p></div>
+        </details>
+
+        <details class="card-surface shadow-card px-6 py-2 group">
+          <summary class="flex items-center justify-between py-4 font-heading font-semibold text-base sm:text-lg">
+            Can I try before I commit?
+            <svg class="faq-icon shrink-0 ml-4" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="#67D63B" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </summary>
+          <div class="faq-content"><p class="text-silver/75 pb-5 pr-8">Yes. Mat Pilates and Ritbox both include a free trial session. Small Group Training offers a &euro;20 trial session, fully credited if you join within 7 days. Online Coaching starts with a free 20-minute discovery call.</p></div>
+        </details>
+
+        <details class="card-surface shadow-card px-6 py-2 group">
+          <summary class="flex items-center justify-between py-4 font-heading font-semibold text-base sm:text-lg">
+            Do you offer online coaching?
+            <svg class="faq-icon shrink-0 ml-4" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="#67D63B" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </summary>
+          <div class="faq-content"><p class="text-silver/75 pb-5 pr-8">Yes. Online Coaching is &euro;149/month for a custom training programme, updated every 4 weeks, with weekly coach check-ins. No contract. Start with a free 20-minute discovery call.</p></div>
+        </details>
+
+        <details class="card-surface shadow-card px-6 py-2 group">
+          <summary class="flex items-center justify-between py-4 font-heading font-semibold text-base sm:text-lg">
+            Can I rent the studio?
+            <svg class="faq-icon shrink-0 ml-4" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="#67D63B" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </summary>
+          <div class="faq-content"><p class="text-silver/75 pb-5 pr-8">Yes. We offer Full Studio Private Rental for content creators, fitness professionals, photographers, videographers and corporate wellness events. Enquire via WhatsApp to check availability and rates.</p></div>
+        </details>
+
+        <details class="card-surface shadow-card px-6 py-2 group">
+          <summary class="flex items-center justify-between py-4 font-heading font-semibold text-base sm:text-lg">
+            How do I contact you?
+            <svg class="faq-icon shrink-0 ml-4" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="#67D63B" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </summary>
+          <div class="faq-content text-silver/75 pb-5 pr-8">
+            WhatsApp or call <a href="https://wa.me/353874781582" target="_blank" rel="noopener noreferrer" data-event="click_whatsapp" data-event-location="faq" class="text-evolve underline">+353 87 478 1582</a>
+            or email <a href="mailto:info@croievolve.ie" data-event="click_email" data-event-location="faq" class="text-evolve underline">info@croievolve.ie</a>. We usually reply within the day.
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FINAL CTA ===================== -->
+  <section class="relative py-24 sm:py-32 overflow-hidden glow-radial noise bg-black">
+    <div class="relative max-w-3xl mx-auto px-5 sm:px-8 text-center" style="z-index:2;">
+      <h2 class="font-heading font-extrabold text-3xl sm:text-5xl tracking-[-0.02em] mb-6" data-reveal>Ready to Evolve?</h2>
+      <p class="text-silver/80 text-lg mb-10" data-reveal>Book your trial session and meet your coach in person at our private Dublin 8 studio.</p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4" data-reveal>
+        <a href="https://wa.me/353874781582?text=Hi%20Cro%C3%AD%20Evolve%2C%20I%27d%20like%20to%20book%20a%20trial%20session%21"
+           target="_blank" rel="noopener noreferrer"
+           data-event="click_primary_cta" data-event-location="final_cta"
+           class="btn-primary">
+          Book a Trial Session
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="tel:+353874781582" data-event="click_call" data-event-location="final_cta" class="btn-secondary">Call Us</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="bg-graphite border-t border-white/5 pt-16 pb-28 md:pb-12">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+      <div class="lg:col-span-1">
+        <img src="brand_assets/CROI_LOGO_trimmed.png" alt="Croí Evolve Fitness logo" class="h-12 w-auto mb-5">
+        <p class="text-silver/65 text-sm leading-relaxed">Personal training and small group coaching in a private Dublin 8 studio. Coached with heart, built to last.</p>
+        <div class="flex gap-4 mt-6">
+          <a href="https://www.instagram.com/croievolve/" target="_blank" rel="noopener noreferrer" aria-label="Croí Evolve on Instagram" data-event="click_social_link" data-event-location="footer" class="text-silver/70 hover:text-evolve transition-colors">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@croievolve" target="_blank" rel="noopener noreferrer" aria-label="Croí Evolve on TikTok" data-event="click_social_link" data-event-location="footer" class="text-silver/70 hover:text-evolve transition-colors">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 3v9.5a3.8 3.8 0 1 1-3.8-3.8M16 3a5.5 5.5 0 0 0 5 5.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="font-heading font-semibold text-sm uppercase tracking-[0.1em] text-silver/50 mb-5">Services</h3>
+        <ul class="space-y-3 text-sm text-silver/75">
+          <li><a href="#services" class="hover:text-evolve transition-colors">Semi-Private PT</a></li>
+          <li><a href="#services" class="hover:text-evolve transition-colors">Small Group Training</a></li>
+          <li><a href="#services" class="hover:text-evolve transition-colors">Mat Pilates</a></li>
+          <li><a href="#services" class="hover:text-evolve transition-colors">Ritbox</a></li>
+          <li><a href="#services" class="hover:text-evolve transition-colors">Online Coaching</a></li>
+          <li><a href="#services" class="hover:text-evolve transition-colors">Studio Rental</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="font-heading font-semibold text-sm uppercase tracking-[0.1em] text-silver/50 mb-5">Company</h3>
+        <ul class="space-y-3 text-sm text-silver/75">
+          <li><a href="#why-us" class="hover:text-evolve transition-colors">Why Us</a></li>
+          <li><a href="#about" class="hover:text-evolve transition-colors">About</a></li>
+          <li><a href="#testimonials" class="hover:text-evolve transition-colors">Member Stories</a></li>
+          <li><a href="#location" class="hover:text-evolve transition-colors">Location</a></li>
+          <li><a href="#faq" class="hover:text-evolve transition-colors">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="font-heading font-semibold text-sm uppercase tracking-[0.1em] text-silver/50 mb-5">Contact</h3>
+        <ul class="space-y-3 text-sm text-silver/75 mb-6">
+          <li><a href="tel:+353874781582" data-event="click_call" data-event-location="footer" class="hover:text-evolve transition-colors">+353 87 478 1582</a></li>
+          <li><a href="https://wa.me/353874781582" target="_blank" rel="noopener noreferrer" data-event="click_whatsapp" data-event-location="footer" class="hover:text-evolve transition-colors">WhatsApp Us</a></li>
+          <li><a href="mailto:info@croievolve.ie" data-event="click_email" data-event-location="footer" class="hover:text-evolve transition-colors">info@croievolve.ie</a></li>
+          <li><a href="https://maps.app.goo.gl/NfHRKNemuNTQok5r9" target="_blank" rel="noopener noreferrer" data-event="click_location" data-event-location="footer" class="hover:text-evolve transition-colors">Bride Road, Dublin 8</a></li>
+        </ul>
+        <a href="https://wa.me/353874781582?text=Hi%20Cro%C3%AD%20Evolve%2C%20I%27d%20like%20to%20book%20a%20trial%20session%21"
+           target="_blank" rel="noopener noreferrer"
+           data-event="click_primary_cta" data-event-location="footer"
+           class="btn-primary text-sm">Book a Trial Session</a>
+      </div>
+    </div>
+
+    <div class="border-t border-white/5 pt-6 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 text-center text-xs text-silver/45">
+      <span>&copy; 2026 Cro&iacute; Evolve Fitness. All rights reserved.</span>
+      <span class="hidden sm:inline">&middot;</span>
+      <a href="privacy-policy.html" class="hover:text-evolve transition-colors">Privacy Policy</a>
+      <span class="hidden sm:inline">&middot;</span>
+      <a href="terms.html" class="hover:text-evolve transition-colors">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== STICKY MOBILE CTA ===================== -->
+<div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-black/95 backdrop-blur-md border-t border-white/10 px-4 py-3 flex gap-3">
+  <a href="tel:+353874781582"
+     data-event="click_call" data-event-location="sticky_mobile"
+     class="btn-secondary justify-center flex-1">Call</a>
+  <a href="https://wa.me/353874781582?text=Hi%20Cro%C3%AD%20Evolve%2C%20I%27d%20like%20to%20book%20a%20trial%20session%21"
+     target="_blank" rel="noopener noreferrer"
+     data-event="click_primary_cta" data-event-location="sticky_mobile"
+     class="btn-primary justify-center flex-[2]">
+    Book a Trial Session
+  </a>
+</div>
+
+<!-- ===================== COOKIE CONSENT ===================== -->
+<div id="cookie-banner" class="hidden fixed bottom-20 md:bottom-4 inset-x-3 sm:inset-x-auto sm:right-4 sm:max-w-sm z-50">
+  <div class="card-surface shadow-glow-lg p-5 sm:p-6">
+    <p class="text-sm text-silver/80 mb-4">We use cookies to understand how visitors use this site and improve it. See our <a href="privacy-policy.html" class="underline hover:text-evolve">Privacy Policy</a>.</p>
+    <div class="flex gap-3">
+      <button id="cookie-accept" class="btn-primary flex-1 justify-center text-sm">Accept</button>
+      <button id="cookie-decline" class="btn-secondary flex-1 justify-center text-sm">Decline</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Mobile nav toggle
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const hamburgerIcon = document.getElementById('hamburger-icon');
+  let menuOpen = false;
+
+  function setMenu(open) {
+    menuOpen = open;
+    mobileMenu.classList.toggle('open', open);
+    hamburger.setAttribute('aria-expanded', String(open));
+    const lines = hamburgerIcon.querySelectorAll('.hamburger-line');
+    if (open) {
+      lines[0].style.transform = 'translateY(6px) rotate(45deg)';
+      lines[1].style.opacity = '0';
+      lines[2].style.transform = 'translateY(-6px) rotate(-45deg)';
+    } else {
+      lines[0].style.transform = '';
+      lines[1].style.opacity = '1';
+      lines[2].style.transform = '';
+    }
+  }
+
+  hamburger.addEventListener('click', () => setMenu(!menuOpen));
+  mobileMenu.querySelectorAll('.nav-link').forEach(link => {
+    link.addEventListener('click', () => setMenu(false));
+  });
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('[data-reveal]');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => observer.observe(el));
+
+  // ===== Cookie consent + GA4 (loads only after consent, per GDPR) =====
+  const GA_MEASUREMENT_ID = 'G-13YL5R0FGT';
+  const cookieBanner = document.getElementById('cookie-banner');
+  const cookieConsent = localStorage.getItem('cookie_consent');
+
+  function loadGA4() {
+    if (!GA_MEASUREMENT_ID || GA_MEASUREMENT_ID.indexOf('XXXX') !== -1) return;
+    const gaScript = document.createElement('script');
+    gaScript.src = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`;
+    gaScript.async = true;
+    document.head.appendChild(gaScript);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_MEASUREMENT_ID);
+  }
+
+  if (cookieConsent === 'accepted') {
+    loadGA4();
+  } else if (!cookieConsent) {
+    cookieBanner.classList.remove('hidden');
+  }
+
+  document.getElementById('cookie-accept').addEventListener('click', () => {
+    localStorage.setItem('cookie_consent', 'accepted');
+    cookieBanner.classList.add('hidden');
+    loadGA4();
+  });
+  document.getElementById('cookie-decline').addEventListener('click', () => {
+    localStorage.setItem('cookie_consent', 'declined');
+    cookieBanner.classList.add('hidden');
+  });
+
+  // ===== Generic click tracking for every [data-event] element =====
+  document.querySelectorAll('[data-event]').forEach((el) => {
+    el.addEventListener('click', () => {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', el.dataset.event, { event_location: el.dataset.eventLocation || '' });
+      }
+    });
+  });
+
+  // ===== Contact form (Web3Forms — AJAX with native-submit fallback) =====
+  const contactForm = document.getElementById('contact-form');
+
+  function showContactSuccess() {
+    const statusEl = document.getElementById('contact-status');
+    const submitBtn = document.getElementById('contact-submit');
+    statusEl.classList.remove('hidden');
+    statusEl.textContent = "Thanks, your message has been sent. We'll be in touch soon.";
+    statusEl.className = 'text-sm text-center text-evolve';
+    submitBtn.disabled = false;
+    submitBtn.textContent = 'Send Message';
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', 'click_contact_form', { event_location: 'contact_section' });
+    }
+  }
+
+  if (contactForm) {
+    // Point Web3Forms' post-submit redirect back at this page, on whatever domain it's actually running on.
+    document.getElementById('contact-redirect').value = `${window.location.origin}/index.html?contact=success#contact`;
+
+    contactForm.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      const statusEl = document.getElementById('contact-status');
+      const submitBtn = document.getElementById('contact-submit');
+      const payload = Object.fromEntries(new FormData(contactForm));
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending...';
+      statusEl.classList.remove('hidden');
+      statusEl.textContent = 'Sending your message...';
+      statusEl.className = 'text-sm text-center text-silver/60';
+
+      try {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify(payload),
+        });
+        const result = await res.json();
+        if (result.success) {
+          showContactSuccess();
+          contactForm.reset();
+        } else {
+          statusEl.textContent = 'Something went wrong. Please try WhatsApp or email instead.';
+          statusEl.className = 'text-sm text-center text-red-400';
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Send Message';
+        }
+      } catch (err) {
+        // Fetch/CORS blocked in this environment — fall back to a plain form POST,
+        // which isn't subject to CORS since it's a full navigation, not an XHR.
+        contactForm.submit();
+      }
+    });
+  }
+
+  // If we're back from a Web3Forms redirect after the native-submit fallback, show success.
+  if (new URLSearchParams(window.location.search).get('contact') === 'success') {
+    showContactSuccess();
+    document.getElementById('contact')?.scrollIntoView();
+    window.history.replaceState(null, '', window.location.pathname + window.location.hash);
+  }
+</script>
+
+</body>
+</html>
